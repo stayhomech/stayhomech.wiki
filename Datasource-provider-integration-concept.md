@@ -15,6 +15,22 @@ This concepts describes the idea on how we could integrate various data-provider
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
 * Performs an update or create  
 
+### Sync-Service JSON Input (DRAFT)
+```json
+{
+    "id": "string",
+    "name": "string",
+    "description": "string",
+    "zip": "string (eg: 1234)",
+    "website": "string",
+    "phone": "string",
+    "email": "string",
+    "category": "string",
+    "delivery": "string"
+}
+```
+
+
 # StayHome API
 
 The API provides a /requests endpoint that must be used to add/update/remove requests. Each request is identified by a unique UUID. The following exposed fields are defines :
