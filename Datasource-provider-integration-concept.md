@@ -20,7 +20,7 @@ This concepts describes the idea on how we could integrate various data-provider
 The API provides a /requests endpoint that must be used to add/update/remove requests. Each request is identified by a unique UUID. The following exposed fields are defines :
 
 Field | Access | Type | Description
---- | --- | --- | ---
+:--- | :---: | :---: | :---
 uuid | RO | UUID | Unique ID of the request generated at creation. This ID must be used to reference a Request in any further interaction
 handled | RO | Boolean | Defines if the Request has been handled already
 deleted | RO | Boolean | Defines if the Request has been deleted
