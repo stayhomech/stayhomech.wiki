@@ -42,7 +42,7 @@ handled | RO | Boolean | Defines if the Request has been handled already
 deleted | RO | Boolean | Defines if the Request has been deleted
 creation | RO | DateTime | Creation time of the request
 update | RO | DateTime | Time of last update
-ttl | RO
+ttl | RW | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
 
 
 Possible Deletion Strategy:
