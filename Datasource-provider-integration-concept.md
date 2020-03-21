@@ -57,15 +57,5 @@ email | RW | No | Email | Email address
 
 Fields in bold are mandatory.
 
-Possible Deletion Strategy:
-
-As it is not so easy to build the difference-set of the source-system (master) and our system I propose to use a TTL based approach to delete entries. Every other approach implies a stateful servie to build the difference-set.
-
-TTL-Approach:
-
-- Every Request/Business on the Backend has a TTL (Time-To-Live) Flag
-- The TTL is re-newed every time we update an existing entry 
-
-
 
 
