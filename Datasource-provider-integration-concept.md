@@ -15,6 +15,20 @@ This concepts describes the idea on how we could integrate various data-provider
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
 * Performs an update or create  
 
+# StayHome API
+
+The API provides a /requests endpoint that must be used to add/update/remove requests. Each request is identified by a unique UUID. The following exposed fields are defines :
+
+Field | Access | Type | Description
+--- | --- | --- | ---
+uuid | RO | UUID | Unique ID of the request generated at creation. This ID must be used to reference a Request in any further interaction
+handled | RO | Boolean | Defines if the Request has been handled already
+deleted | RO | Boolean | Defines if the Request has been deleted
+creation | RO | DateTime | Creation time of the request
+update | RO | DateTime | Time of last update
+ttl | RO
+
+
 Possible Deletion Strategy:
 
 As it is not so easy to build the difference-set of the source-system (master) and our system I propose to use a TTL based approach to delete entries. Every other approach implies a stateful servie to build the difference-set.
