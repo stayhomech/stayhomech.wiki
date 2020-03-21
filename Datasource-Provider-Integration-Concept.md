@@ -11,6 +11,7 @@ This concepts describes the idea on how we could integrate various data-provider
 ## Sync-Service
 
 * Receives Data from the Integrator-Apps
+* Resolves the zip code to the stayhome internal NPA-id
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
 * Performs an update or create  
 
