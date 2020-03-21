@@ -43,16 +43,16 @@ handled | RO | No | Boolean | Defines if the Request has been handled already
 deleted | RO | No | Boolean | Defines if the Request has been deleted
 creation | RO | No | DateTime | Creation time of the request
 update | RO | No | DateTime | Time of last update
-ttl | RW | No | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
+**ttl** | RW | No | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
 source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
-name | RW | No | Varchar(255) | Name of the business
-description | RW | No | Text | Description of the business
-location | RW | No | Key | Integer key matching an NPA. This can be queried using the /npas endpoint.
+**name** | RW | No | Varchar(255) | Name of the business
+**description** | RW | No | Text | Description of the business
+**location** | RW | No | Key | Integer key matching an NPA. This can be queried using the /npas endpoint.
 website | RW | No | URL | Website URL
 phone | RW | No | Phone number | Phone number
 email | RW | No | Email | Email address
-category | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
-delivery | RW | No | Text | The contant of this field is used to determine the delivery perimeter of the service
+**category** | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
+**delivery** | RW | No | Text | The contant of this field is used to determine the delivery perimeter of the service
 
 
 
