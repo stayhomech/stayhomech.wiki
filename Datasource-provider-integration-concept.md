@@ -1,4 +1,5 @@
 # Concept
+
 This concepts describes the idea on how we could integrate various data-providers
 
 ##  Integrator-App:
@@ -35,14 +36,15 @@ This concepts describes the idea on how we could integrate various data-provider
 
 The API provides a /requests endpoint that must be used to add/update/remove requests. Each request is identified by a unique UUID. The following exposed fields are defines :
 
-Field | Access | Type | Description
+Field | Access | Searchable | Type | Description
 :--- | :---: | :---: | :---
-uuid | RO | UUID | Unique ID of the request generated at creation. This ID must be used to reference a Request in any further interaction
-handled | RO | Boolean | Defines if the Request has been handled already
-deleted | RO | Boolean | Defines if the Request has been deleted
-creation | RO | DateTime | Creation time of the request
-update | RO | DateTime | Time of last update
-ttl | RW | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
+uuid | RO | Yes | UUID | Unique ID of the request generated at creation. This ID must be used to reference a Request in any further interaction
+handled | RO | NO | Boolean | Defines if the Request has been handled already
+deleted | RO | NO | Boolean | Defines if the Request has been deleted
+creation | RO | NO | DateTime | Creation time of the request
+update | RO | NO | DateTime | Time of last update
+ttl | RW | NO | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
+
 
 
 Possible Deletion Strategy:
