@@ -53,8 +53,9 @@ phone | RW | No | Phone number | Phone number
 email | RW | No | Email | Email address
 **category** | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
 **delivery** | RW | No | Text | The contant of this field is used to determine the delivery perimeter of the service
+**checksum** | RW | No | Varchar(255) | The content of this field must be a checksum representing the content of the Request. If this checksum change, all matching Businesses will be flagged for manual review. Don't change this field at every update !
 
-
+Fields in bold are mandatory.
 
 Possible Deletion Strategy:
 
