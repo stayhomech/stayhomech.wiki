@@ -5,13 +5,13 @@ The API provides a /requests endpoint that must be used to add/update/remove req
 Field | Access | Searchable | Type | Description
 :--- | :---: | :---: | :---: | :---
 **ttl** | RW | No | Integer | Number of seconds to keep the Request in the database. This is used to automatically remove Requests and matching Business(es) if the datasource-provider is not updating the Request frequently. The TTL value can be chosen by the datasource-provider and must be updated on each Request update.
-source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
 **name** | RW | No | Varchar(255) | Name of the business
 **description** | RW | No | Text | Description of the business
 **location** | RW | No | Text | Location information of the business
 **category** | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
 **delivery** | RW | No | Text | The content of this field is used to determine the delivery perimeter of the service
 **checksum** | RW | No | Varchar(255) | The content of this field must be a checksum representing the content of the Request. If this checksum change, all matching Businesses will be flagged for manual review. Don't change this field at every update !
+source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
 contact | RW | No | Text | Raw contact information
 website | RW | No | Text | Website URL
 phone | RW | No | Text | Phone number
