@@ -15,8 +15,9 @@ This concepts describes the idea on how we could integrate various data-provider
 * Resolves the zip code to the stayhome internal NPA-id
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
 * Resolves the ZipCode to the NPA-ID
-* If there is a existing Request use it's uuid for the POST (update) else POST a new one (create)
 * Generate a checksum over some fields (description, name, zip, categories etc.)
+* If there is a existing Request use it's uuid for the POST (update) else POST a new one (create)
+
 
 ### Sync-Service JSON Input (Example)
 ```json
