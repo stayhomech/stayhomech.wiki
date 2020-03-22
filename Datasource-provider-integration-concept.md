@@ -14,9 +14,7 @@ This concepts describes the idea on how we could integrate various data-provider
 GitHub: https://github.com/pavax/stayhome-sync-service
 
 * Receives Data from the Integrator-Apps
-* Resolves the zip code to the stayhome internal NPA-id
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
-* Resolves the ZipCode to the NPA-ID
 * Generate a checksum over some fields (description, name, zip, categories etc.)
 * If there is a existing Request use it's uuid for the POST (update) else POST a new one (create)
 
