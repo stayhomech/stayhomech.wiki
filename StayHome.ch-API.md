@@ -1,4 +1,4 @@
-# StayHome API
+# Requests endpoint
 
 The API provides a /requests endpoint that must be used to add/update/remove requests. Each request is identified by a unique UUID. The following exposed fields are defines :
 
@@ -13,12 +13,13 @@ update | RO | No | DateTime | Time of last update
 source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
 **name** | RW | No | Varchar(255) | Name of the business
 **description** | RW | No | Text | Description of the business
-**location** | RW | No | Key | Integer key matching an NPA. This can be queried using the /npas endpoint.
-website | RW | No | URL | Website URL
-phone | RW | No | Phone number | Phone number
-email | RW | No | Email | Email address
+**location** | RW | No | Text | Location information of the business
+contact | RW | No | Text | Raw contact information
+website | RW | No | Text | Website URL
+phone | RW | No | Text | Phone number
+email | RW | No | Text | Email address
 **category** | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
-**delivery** | RW | No | Text | The contant of this field is used to determine the delivery perimeter of the service
+**delivery** | RW | No | Text | The content of this field is used to determine the delivery perimeter of the service
 **checksum** | RW | No | Varchar(255) | The content of this field must be a checksum representing the content of the Request. If this checksum change, all matching Businesses will be flagged for manual review. Don't change this field at every update !
 
 Fields in bold are mandatory.
