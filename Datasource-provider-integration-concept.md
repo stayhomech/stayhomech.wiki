@@ -24,22 +24,19 @@ GitHub: https://github.com/pavax/stayhome-sync-service
 ### Sync-Service JSON Input (Example)
 ```json
 {
-  "categories": [
-    "A",
-    "B"
-  ],
-  "delivery": "Bern, Köniz, Wabern, Liebefeld",
-  "description": "Lorem Ipsum",
-  "email": "test@example.com",
-  "id": "1234",
-  "name": "test company",
-  "phone": "+41 12 345 67 89",
-  "providerName": "datasource-xy",
-  "website": "http://www.example.com",
-  "zipCode": "3000"
+  "categories": string // opt
+  "delivery": "string", // opt
+  "description": "string", // req
+  "contact": "string",  // opt
+  "email": "string",  // opt
+  "id": "1234", // req
+  "name": "string", //req
+  "phone": "", // opt
+  "providerName": "datasource-xy", // req
+  "website": "string", //opt
+  "location": "string" // opt
 }
 ```
-
 
 # StayHome API
 
