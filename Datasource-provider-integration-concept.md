@@ -16,18 +16,22 @@ This concepts describes the idea on how we could integrate various data-provider
 * Checks if there is already an Request/Business having the correlation-Id (externalId+sourceSystem)
 * Performs an update or create  
 
-### Sync-Service JSON Input (DRAFT)
+### Sync-Service JSON Input (Example)
 ```json
 {
-    "id": "string",
-    "name": "string",
-    "description": "string",
-    "zip": "string (eg: 1234)",
-    "website": "string",
-    "phone": "string",
-    "email": "string",
-    "category": "string",
-    "delivery": "string"
+  "categories": [
+    "A",
+    "B"
+  ],
+  "delivery": "Bern, Köniz, Wabern, Liebefeld",
+  "description": "Lorem Ipsum",
+  "email": "test@example.com",
+  "id": "1234",
+  "name": "test company",
+  "phone": "+41 12 345 67 89",
+  "providerName": "datasource-xy",
+  "website": "http://www.example.com",
+  "zipCode": "3000"
 }
 ```
 
