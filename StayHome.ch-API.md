@@ -11,15 +11,13 @@ Field | Access | Searchable | Type | Description
 **category** | RW | No | Text | The content of this field is used to choose matching categories when creating the Business
 **delivery** | RW | No | Text | The content of this field is used to determine the delivery perimeter of the service
 **checksum** | RW | No | Varchar(255) | The content of this field must be a checksum representing the content of the Request. If this checksum change, all matching Businesses will be flagged for manual review. Don't change this field at every update !
+**lang** | RW | No | Varchar(2) | Two-chars code of the main language of the request. For example 'en', 'de', 'fr' or 'it'
 source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
 contact | RW | No | Varchar(255) | Raw contact information
 website | RW | No | Varchar(255) | Website URL
 phone | RW | No | Varchar(255) | Phone number
 email | RW | No | Varchar(255) | Email address
 uuid | RO | Yes | UUID | Unique ID of the request generated at creation. This ID must be used to reference a Request in any further interaction
-handled | RO | No | Boolean | Defines if the Request has been handled already
-deleted | RO | No | Boolean | Defines if the Request has been deleted
-creation | RO | No | DateTime | Creation time of the request
-update | RO | No | DateTime | Time of last update
+status | RO | No | Int | Internal status of the request
 
 Fields in bold are mandatory.
