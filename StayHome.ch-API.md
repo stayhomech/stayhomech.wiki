@@ -13,7 +13,7 @@ Field | Access | Searchable | Type | Description
 **checksum** | RW | No | Varchar(255) | The content of this field must be a checksum representing the content of the Request. If this checksum change, all matching Businesses will be flagged for manual review. Don't change this field at every update !
 **lang** | RW | No | Varchar(2) | Two-chars code of the main language of the request. For example 'en', 'de', 'fr' or 'it'
 source_uuid | RW | Yes | Varchar(255) | This field can be used to store an arbitrary string that can serve as a statefull reference the stateless providers
-contact | RW | No | Varchar(255) | Raw contact information
+contact | RW | No | Text | Raw contact information
 website | RW | No | Varchar(255) | Website URL
 phone | RW | No | Varchar(255) | Phone number
 email | RW | No | Varchar(255) | Email address
