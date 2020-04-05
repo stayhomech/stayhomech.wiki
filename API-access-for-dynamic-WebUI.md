@@ -34,14 +34,3 @@ This endpoint is only valid for 30 seconds after the last call to the static con
 When the user wants to get more information about a business (by click the "[+] More" link), the UI can dynamically load a full record for the business at the following endpoint:
 
 `/business/<business_pk>/`
-
-# Long-term strategy
-
-In the long-term, the stayhome.ch system should be composed of the following components:
-
-* A backend system running Django and exposing:
-  * API endpoints for other components
-  * A private Django administration UI to manage the UI
-  * A private Contribute section to manage content (using the API)
-* A synchronization agent in charge of the crawling of external data-sources and the importation as requests through the API
-* A dynamic UI based on client-side rendering like Angular, React or any other. This UI will fetch data though the API endpoints and will be served using it's own infrastructure.
