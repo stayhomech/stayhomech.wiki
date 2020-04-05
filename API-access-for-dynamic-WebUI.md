@@ -1,0 +1,22 @@
+# API access for dynamic WebUI
+
+This page describes how a dynamic WebUI should access the information from the database using dedicated API endpoints.
+
+## 1. Transition from static to dynamic content
+
+Currently, the dynamic WebUI built in ReactJS is only used on the content page. This page is called through the URL /<postal_code>/<city>/. This page is rendered using the content_react.html template:
+
+`./pubsite/templates/content_react.html`
+
+This template load the required webpack bundles and launch the dynamic application. The required context information is passed through a JavaScript dictionary attached to the `window` DOM element. This dictionary is called `props` and contains the following keys:
+
+```javascript
+window.props = {
+    'content_uuid': '<content_uuid>',         // This is the unique ID of the content to load dynamically
+    'react_mount': '<dom_element>',           // The DOM element where the dynamic content should be loaded
+    'lang': '<lang>',                         // The current interface language ('en', 'de', 'fr' or 'it', defaults to 'en')
+    'running-env': '<running_env>',           // The running environment name ('prod', 'pre-prod', 'dev', ...)
+    'locize_api_key': '<locize_api_key>',     // Locize translation service API key
+    'csrf_token': '<csrf_token>'              // CSRF token required by Django to call API
+}
+```
