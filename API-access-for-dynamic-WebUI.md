@@ -28,3 +28,9 @@ Once the dynamic UI is loaded, it can fetch the initial content that contains a 
 `/content/<content_uuid>/`
 
 This endpoint is only valid for 30 seconds after the last call to the static content.
+
+## 3. Get details about a business
+
+When the user wants to get more information about a business (by click the "[+] More" link), the UI can dynamically load a full record for the business at the following endpoint:
+
+`/business/<business_pk>/`
