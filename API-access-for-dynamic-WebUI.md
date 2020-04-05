@@ -20,3 +20,11 @@ window.props = {
     'csrf_token': '<csrf_token>'              // CSRF token required by Django to call API
 }
 ```
+
+## 2. Get initial content
+
+Once the dynamic UI is loaded, it can fetch the initial content that contains a list of businesses for the given location as well as all required information for an initial display. This is performed by calling :
+
+`/content/<content_uuid>/`
+
+This endpoint is only valid for 30 seconds after the last call to the static content.
